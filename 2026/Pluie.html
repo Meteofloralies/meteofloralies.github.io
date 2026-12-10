@@ -2,7 +2,7 @@
 <html><head>
   
   <meta charset="UTF-8">
-  <title>Pluie Novembre_2026</title>
+  <title>Pluie Décembre_2026</title>
 
   
   
@@ -47,7 +47,7 @@ border-color: #000000;
   
   <script type="text/javascript">
 function coords() { //cette fonction définit les coordonnées des cellules à annoter ainsi que le contenu de leur annotation
-var firstWeekLength = 7; //on définit le nombre de jours dans la première semaine du mois
+var firstWeekLength = 2; //on définit le nombre de jours dans la première semaine du mois
 var datas = { //on définit le texte à afficher pour chaque cellule
 
 /* ---1er jour--- */
@@ -94,7 +94,7 @@ var datas = { //on définit le texte à afficher pour chaque cellule
 'cell_R09C03': '',
 'cell_R09C04': '',
 'cell_R09C05': '',
-'cell_R09C06': '',
+'cell_R09C06': 'il a plu:<br>de 20h29 à 21h23<br>de 22h10 à 23h08',
 /* ---10ème jour--- */
 'cell_R10C03': '',
 'cell_R10C04': '',
@@ -107,8 +107,8 @@ var datas = { //on définit le texte à afficher pour chaque cellule
 'cell_R11C06': '',
 /* ---12ème jour--- */
 'cell_R12C03': '',
-'cell_R12C04': 'il a plu:<br>de 06h02 à 07h00<br>de 07h32 à 10h54<br>de 10h56 à 11h59',
-'cell_R12C05': 'il a plu:<br>de 12h00 à 13h10',
+'cell_R12C04': '',
+'cell_R12C05': '',
 'cell_R12C06': '',
 /* ---13ème jour--- */
 'cell_R13C03': '',
@@ -121,20 +121,20 @@ var datas = { //on définit le texte à afficher pour chaque cellule
 'cell_R14C05': '',
 'cell_R14C06': '9',
 /* ---15ème jour--- */
-'cell_R15C03': 'il a plu:<br>de 00h08 à 01h05<br>de 05h53 à 05h59',
-'cell_R15C04': 'il a plu:<br>de 06h00 à 06h50<br>de 09h28 à 10h54<br>de 10h56 à 11h59',
-'cell_R15C05': 'il a plu:<br>de 12h00 à 12h25<br>de 12h29 à 14h45<br>de 15h31 à 17h35',
+'cell_R15C03': '',
+'cell_R15C04': '',
+'cell_R15C05': '',
 'cell_R15C06': '',
 /* ---16ème jour--- */
-'cell_R16C03': 'il a plu:<br>de 00h38 à 01h35<br>de 05h37 à 05h59',
-'cell_R16C04': 'il a plu:<br>de 06h00 à 06h35<br>de 11h39 à 11h59',
-'cell_R16C05': 'il a plu:<br>de 12h00 à 17h59',
-'cell_R16C06': 'il a plu:<br>de 18h00 à 18h03<br>de 18h05 à 19h10<br>de 20h31 à 21h30<br>de 23h08 à 23h59',
+'cell_R16C03': '',
+'cell_R16C04': '',
+'cell_R16C05': '',
+'cell_R16C06': '',
 /* ---17ème jour--- */
-'cell_R17C03': 'il a plu:<br>de 00h00 à 05h59',
-'cell_R17C04': 'il a plu:<br>de 06h00 à 07h05',
-'cell_R17C05': 'il a plu:<br>de 17h26 à 17h59',
-'cell_R17C06': 'il a plu:<br>de 18h00 à 18h03<br>de 18h05 à 18h25',
+'cell_R17C03': '',
+'cell_R17C04': '',
+'cell_R17C05': '',
+'cell_R17C06': '',
 /* ---18ème jour--- */
 'cell_R18C03': '',
 'cell_R18C04': '',
@@ -264,7 +264,10 @@ el.style.top = posY +"px"; //on modifie la position verticale en conséquence
   <link href="../../cligne2.css" rel="stylesheet" type="text/css">
 
 </head><body onload="coords()">
-<p style="text-align: center;"> <small><a href="Temperatures.html"><span style="color: white;"><img style="border: 0px solid ; width: 54px; height: 54px;" alt="Thermometre" src="../../Icones/Thermometre.png"></span></a></small>&nbsp;&nbsp;&nbsp;
+<p style="text-align: center;"><br>
+<small><a href="Temperatures.html"><span style="color: white;"></span></a></small></p>
+
+<p style="text-align: center;"><small><a href="Temperatures.html"><span style="color: white;"><img style="border: 0px solid ; width: 54px; height: 54px;" alt="Thermometre" src="../../Icones/Thermometre.png"></span></a></small>&nbsp;&nbsp;&nbsp;
 <a href="Vent.html"><img style="border: 0px solid ; width: 70px; height: 42px;" alt="Icone Vent" src="../../Icones/Vent.png"></a>&nbsp;&nbsp; &nbsp; <a href="Soleil.html"><img style="border: 0px solid ; width: 54px; height: 54px;" src="../../Icones/Soleil.png" alt="Icone Soleil"></a>&nbsp;
 &nbsp;&nbsp; <a href="../../index.html"><span style="text-decoration: underline;"><img style="border: 0px solid ; width: 54px; height: 54px;" alt="Icone accueil" src="../../Icones/Accueil.png"></span></a> </p>
 
